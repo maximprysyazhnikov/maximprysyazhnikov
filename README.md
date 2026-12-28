@@ -1,25 +1,33 @@
+# Hi, I'm Maksym Prysiazhnikov 👋
 
- • AI Agents 🤖 • DevOps ⚙️ • Cybersecurity 🛡️ • Worldbuilder 🌍
+**DevOps / Cloud Engineer • AI Agents 🤖 • Cybersecurity 🛡️ • Worldbuilder 🌍**
+
+[🌐 Portfolio](https://maksymprysiazhnikov.business/) • [LinkedIn](https://www.linkedin.com/in/maxim-prysiazhnikov-b46196163/) • [GitHub](https://github.com/maximprysyazhnikov)
 
 ---
 
 ## 🧬 About Me
 
-I'm **Maksym Prysyazhnikov**, a multidisciplinary engineer combining:
+I'm **Maksym Prysiazhnikov**, a DevOps / Cloud Engineer based in Ukraine, combining infrastructure automation, cloud deployments, cybersecurity, and AI-powered tools.
 
-- 🔧 **DevOps**: infrastructure that thrives in shadows
-- 🤖 **AI Agents**: not just bots — autonomous operators
+I completed the DevOps program at **Mate academy** and work with Linux, Docker, Kubernetes, Terraform, and CI/CD workflows.
+
+
+- 🔧 **DevOps & Cloud**: resilient infrastructure, repeatable deployments, and automation
+- 🤖 **AI Agents**: practical assistants with Python, Telegram, and OpenRouter integrations
 - 📊 **Project Management**: agile frameworks, strategy, execution
-- 🧱 **Web3 Thinking**: crypto as fuel for new-world mechanics
+- 🌍 **Worldbuilding**: AI-assisted lore and creative tools for the KROK universe
 
 ---
 
-## ⚙️ Current Projects
+## ⚙️ Featured Projects
 
-- 🧠 **DevOps AI Agent** — an AI-powered automation system for infrastructure ops
-- 🎮 **KROK: Shadow of Unity** — an AI-driven open-world game with lore
-- 🔐 **Security Lab** — real-world application of Python, SQL, SIEM, IDS/IPS
-- 🧪 **MySQL Engineering Series** — backup, monitoring, slow queries, optimization
+- 🌐 **[Portfolio Website with AI Assistant](https://maksymprysiazhnikov.business/)** — React portfolio with a floating AI assistant and server-side OpenRouter integration. [Source code](https://github.com/maximprysyazhnikov/maximsait)
+- 🧠 **[DevOps AI Agent](https://github.com/maximprysyazhnikov/devops_ai_agent)** — Python Telegram assistant integrated with the OpenRouter API
+- 🎮 **[KROK Worldbuilder Bot](https://github.com/maximprysyazhnikov/krok-worldbuilder-bot)** — multilingual AI assistant for KROK: Shadow of Unity, with lore browsing and image prompt generation
+- 🐱 **[AI Crypto CAT Bot](https://github.com/maximprysyazhnikov/ccbv4.0)** — Python Telegram bot for crypto market analysis and AI-assisted reports
+- 🧪 **MySQL Engineering Series** — [backup and restore](https://github.com/maximprysyazhnikov/rda_task_12_backup_database), [error log monitoring](https://github.com/maximprysyazhnikov/rda_task_10_monitor_error_log), and [slow query analysis](https://github.com/maximprysyazhnikov/rda_task_11_monitor_slow_queries)
+- ⚙️ **DevOps Practice** — [CI/CD pipelines](https://github.com/maximprysyazhnikov/devops_todolist_cicd_task_6_polish_pipeline), [Terraform](https://github.com/maximprysyazhnikov/devops_todolist_terraform_task), and [monitoring](https://github.com/maximprysyazhnikov/devops_todolist_monitoring_task)
 
 ---
 
@@ -27,7 +35,7 @@ I'm **Maksym Prysyazhnikov**, a multidisciplinary engineer combining:
 
 - 🏅 Google Cybersecurity Certificate (Python, SQL, Linux, SIEM, Risk Management)
 - 🏅 Project Management in IT — Beetroot Academy
-- 🧪 DevOps Engineer Program — [70% complete]
+- 🏅 DevOps Engineer Professional Certificate — **Mate academy, 2026** (462+ hands-on tasks)
 - 📘 English B2 (A-93%) — 12Project
 
 ---
@@ -43,22 +51,26 @@ I'm **Maksym Prysyazhnikov**, a multidisciplinary engineer combining:
 
 ## 🛠️ Tech Arsenal
 
-| Category           | Tools & Skills                                                |
-|--------------------|---------------------------------------------------------------|
-| 🛠️ DevOps          | Docker • Bash • GitHub Actions • CI/CD • Kubernetes           |
-| 🔐 Cybersecurity   | SIEM • IDS • Python • SQL • Threat Modelling                  |
-| 🎯 Project Mgmt    | Agile • Scrum • Trello • Gantt • Team Coordination            |
-
+| Category | Tools & Skills |
+| --- | --- |
+| ⚙️ DevOps & Automation | Linux • Docker • Bash • Git • GitHub Actions • CI/CD |
+| ☁️ Cloud & Infrastructure | Kubernetes • Helm • Terraform • Azure • AWS • Railway |
+| 🗄️ Databases | MySQL • PostgreSQL • SQL • Backup/Restore • Migrations • Query Analysis |
+| 🤖 AI & Development | Python • Telegram Bots • OpenRouter API • React |
+| 🔐 Cybersecurity | SIEM • IDS/IPS • Threat Modelling • Risk Management |
+| 🎯 Project Management | Agile • Scrum • Trello • Gantt • Team Coordination |
 
 ---
 
-## 🌐 Socials
+## 🌐 Website & Socials
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-0A9396?style=for-the-badge&logo=googlechrome&logoColor=white)](https://maksymprysiazhnikov.business/)
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/maximua17)
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/qivi23)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/maxisky2595)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/123eror404)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maxim-prysyazhnikov-b46196163)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maxim-prysiazhnikov-b46196163/)
 
 ---
 
