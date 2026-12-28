@@ -103,22 +103,28 @@ I completed the DevOps program at **Mate academy** and work with Linux, Docker, 
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Milestones
 
-![](https://github-profile-trophy.vercel.app/?username=maximprysyazhnikov&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
-
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=maximprysyazhnikov&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=maximprysyazhnikov&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=maximprysyazhnikov&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
+- 🎓 **DevOps Engineer Professional Certificate — Mate academy (2026)**: completed the program with 462+ hands-on tasks
+- 🛡️ **Google Cybersecurity Certificate**
+- 📋 **Project Management in IT — Beetroot Academy**
+- 🌍 **English B2 — 12 Project**
+- 🚀 **[Live portfolio with an AI assistant](https://maksymprysiazhnikov.business/)**
 
 ---
 
+## 📊 GitHub Portfolio Stats
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Public portfolio | Repositories |
+| --- | ---: |
+| [All public repositories](https://github.com/maximprysyazhnikov?tab=repositories) | **104** |
+| [Azure labs](https://github.com/maximprysyazhnikov?tab=repositories&q=azure_) | **18** |
+| [MySQL / database engineering labs](https://github.com/maximprysyazhnikov?tab=repositories&q=rda_) | **12** |
+| [Kubernetes labs](https://github.com/maximprysyazhnikov?tab=repositories&q=kubernetes) | **11** |
+| [Terraform projects and labs](https://github.com/maximprysyazhnikov?tab=repositories&q=terraform) | **8** |
+
+*Snapshot: December 28, 2026. Categories are based on repository names and may overlap.*
+
+[Explore my GitHub activity and contribution graph →](https://github.com/maximprysyazhnikov)
+
+---
